@@ -4,6 +4,6 @@ Open-source projects by [pprb](https://github.com/pprb): code, beer and games, n
 
 ## Projects
 
-- [**tankobon**](https://github.com/arvarus/tankobon)
+- [**skeudenn**](https://github.com/arvarus/skeudenn)
 - [**perlin-noise**](https://github.com/arvarus/perlin-noise)
 - [**basic-rules-engine**](https://github.com/arvarus/basic-rules-engine)
