@@ -4,6 +4,7 @@ Open-source projects by [pprb](https://github.com/pprb): code, beer and games, n
 
 ## Projects
 
+- [**bran-benveg**](https://github.com/arvarus/bran-benveg)
+- [**skarzh**](https://github.com/arvarus/skarzh)
 - [**skeudenn**](https://github.com/arvarus/skeudenn)
 - [**trouz**](https://github.com/arvarus/trouz)
-- [**basic-rules-engine**](https://github.com/arvarus/basic-rules-engine)
